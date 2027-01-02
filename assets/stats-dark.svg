@@ -11,7 +11,7 @@
   <g>
     <svg x="25" y="50" width="16" height="16" viewBox="0 0 16 16" fill="#58a6ff"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>
     <text x="50" y="62" class="label">Total Stars Earned</text>
-    <text x="270" y="62" class="value">30</text>
+    <text x="270" y="62" class="value">31</text>
   </g>
   <g>
     <svg x="25" y="75" width="16" height="16" viewBox="0 0 16 16" fill="#58a6ff"><path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/></svg>
@@ -36,7 +36,7 @@
   <g transform="translate(365, 110)">
     <circle r="40" fill="none" stroke="#30363d" stroke-width="6"/>
     <circle r="40" fill="none" stroke="#58a6ff" stroke-width="6" stroke-linecap="round"
-      transform="rotate(-90)" stroke-dasharray="157.72 251.33"/>
+      transform="rotate(-90)" stroke-dasharray="158.53 251.33"/>
     <text y="8" class="rank">A-</text>
   </g>
 </svg>
